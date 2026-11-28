@@ -119,7 +119,7 @@ const Footer = () => {
           <p className="text-gray-400 text-xs text-center">
   Developed by{" "}
   <a
-    href="https://github.com/thefzan"
+    href="https://thefzan06.vercel.app/"
     target="_blank"
     rel="noopener noreferrer"
     className="text-yellow-400 font-semibold hover:text-white transition"
